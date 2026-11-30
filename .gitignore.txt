@@ -1,0 +1,23 @@
+# Fichiers compilés Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Dossiers de build et de sortie
+bin/
+build/
+target/
+out/
+
+# Fichiers de configuration Eclipse
+.settings/
+.classpath
+.project
+
+# Dossiers de l'IDE
+.metadata/
+.idea/
+
+# Logs
+*.log
